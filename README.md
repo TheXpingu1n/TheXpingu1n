@@ -95,12 +95,7 @@ I work at the intersection of **computational sciences, mathematics, and softwar
   </tr>
 </table>
 
-## GitHub overview
 
-<div align="center">
-
-[![Azad's GitHub stats]](https://github.com/TheXpingu1n)
-[![Top Languages]](https://github.com/TheXpingu1n)
 
 </div>
 
