@@ -2,7 +2,7 @@
 
 # Hi, I'm Azad Mohamed 👋
 
-### Scientific Computing Student · Software Engineer · Computational Enthusiastic & Researcher
+### Scientific Computing Student · Software Engineer · Computational Enthusiast & Researcher
 
 **Fourth-year student at the Faculty of Computers and Information Sciences, Ain Shams University**
 
