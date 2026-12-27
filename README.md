@@ -99,8 +99,8 @@ I work at the intersection of **computational sciences, mathematics, and softwar
 
 <div align="center">
 
-[![Azad's GitHub stats](https://github-readme-stats.vercel.app/api?username=TheXpingu1n&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/TheXpingu1n)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TheXpingu1n&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/TheXpingu1n)
+[![Azad's GitHub stats]](https://github.com/TheXpingu1n)
+[![Top Languages]](https://github.com/TheXpingu1n)
 
 </div>
 
