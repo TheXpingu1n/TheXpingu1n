@@ -13,7 +13,7 @@
 
 ## About me
 
-I work at the intersection of **computation, mathematics, and software engineering**, using code to explore complex systems and turn ideas into practical solutions.
+I work at the intersection of **computational sciences, mathematics, and software engineering**, using code to explore complex systems and turn ideas into practical solutions.
 
 - **AI & perception:** Deep learning and computer vision
 - **Systems:** Operating systems, low-level engineering, and systems design
