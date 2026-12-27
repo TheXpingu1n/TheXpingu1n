@@ -19,7 +19,7 @@ I work at the intersection of **computation, mathematics, and software engineeri
 - **Systems:** Operating systems, low-level engineering, and systems design
 - **Scientific computing:** Formal mathematics, algorithms, geometry, and digital signal processing
 - **Computational humanities:** Archaeology, anthropology, and history
-- **Exploring:** Quantum computing and its practical applications
+- **Exploring:** Computational humanities, ML & AI, Formal Verification and Quantum computing, and their practical applications. *(and way more!)*
 - **Approach:** Learn continuously, experiment deliberately, and build consistently
 
 ## Technologies
